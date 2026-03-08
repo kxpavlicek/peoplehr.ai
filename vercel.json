@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://peoplehr.framer.website/",
+      "permanent": false
+    }
+  ]
+}
